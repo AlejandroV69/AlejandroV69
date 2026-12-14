@@ -11,19 +11,14 @@
 
 <p><img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="adam-pw" /></p>
 
----
-
 ### Sobre Mí
 
-Soy estudiante de Ingeniería de Sistemas en mi **último semestre** con una gran pasión por el **Desarrollo Web Full-Stack**. Actualmente me desempeño como **Pasante Académico** en Humanitas Administradora de Riesgos.
+Soy **Ingeniero de Sistemas** con enfoque en **Desarrollo Web Full-Stack**, arquitectura de software y optimización de procesos. Me he desempeñado como **Pasante Académico** en **Humanitas Administradora de Riesgos**, construyendo y trabajando sobre soluciones digitales reales.
 
--  Cursando el **10mo semestre** de Ingeniería de Sistemas.
--  Enfocado en perfeccionar mis habilidades en el desarrollo web.
--  Me interesa la arquitectura de software y la optimización de procesos.
--  Contacto: **yermainviana0508@gmail.com**.
--  Abierto a oportunidades y proyectos desafiantes en desarrollo web.
-
----
+- 💻 Desarrollo aplicaciones web full-stack con **React, Angular, TypeScript, Python (Django)** y bases de datos como **PostgreSQL, Supabase, Oracle y MySQL**.
+- 🏗️ Me interesa el diseño de arquitectura limpia, modelado de datos y automatización de flujos.
+- 📫 Contacto: **yermainviana0508@gmail.com**.
+- 🚀 Abierto a oportunidades laborales, colaboraciones y proyectos desafiantes en desarrollo web.
 
 ### 🛠️ Tecnologías y Herramientas
 
