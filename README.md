@@ -3,9 +3,10 @@
 
 <br>
 
-<p align="right"> <h3>Profile Views :-</h3> <img src="https://komarev.com/ghpvc/?username=adam-pw&label=Profile%20views&color=0e75b6&style=flat"
-    alt="adam-pw" /> 
-  </p>
+<p align="right">
+  <h3>Profile Views :-</h3>
+  <img src="https://komarev.com/ghpvc/?username=AlejandroV69&label=Profile%20views&color=0e75b6&style=flat" alt="AlejandroV69" />
+</p>
 
 <br>
 
@@ -19,6 +20,8 @@ Soy **Ingeniero de Sistemas** con enfoque en **Desarrollo Web Full-Stack**, arqu
 - 🏗️ Me interesa el diseño de arquitectura limpia, modelado de datos y automatización de flujos.
 - 📫 Contacto: **yermainviana0508@gmail.com**.
 - 🚀 Abierto a oportunidades laborales, colaboraciones y proyectos desafiantes en desarrollo web.
+
+---
 
 ### 🛠️ Tecnologías y Herramientas
 
@@ -47,8 +50,8 @@ Soy **Ingeniero de Sistemas** con enfoque en **Desarrollo Web Full-Stack**, arqu
 <p align="center">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" title="Git"/>
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" title="VS Code"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="45" title="MySQL Workbench"/> 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dbeaver/dbeaver-original.svg" width="45" title="DBeaver"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="45" title="MySQL Workbench"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dbeaver/dbeaver-original.svg" width="45" title="DBeaver"/>
 </p>
 
 ---
