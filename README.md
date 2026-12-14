@@ -1,27 +1,29 @@
-<h1 align="center">Hi 👋, I'm Adam Pithenwala</h1>
-<h3 align="center">Student at MITS, Gwalior🌟.</h3>
+<h1 align="center">Hola, Soy Alejandro Viana</h1>
+<h3 align="center">Soy Ingeniero de Sistemas | Full-Stack Developer 🌟</h3>
 
 <br>
 
-<p align="right"> <h3>Profile Views :-</h3> <img src="https://komarev.com/ghpvc/?username=adam-pw&label=Profile%20views&color=0e75b6&style=flat"
-    alt="adam-pw" /> 
-  </p>
+<p align="right">
+  <h3>Profile Views :-</h3>
+  <img src="https://komarev.com/ghpvc/?username=AlejandroV69&label=Profile%20views&color=0e75b6&style=flat" alt="AlejandroV69" />
+</p>
 
 <br>
 
-<p><img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="adam-pw" /></p>
+<p align="right">
+  <img src="./developer.gif" width="220" alt="Alejandro Viana Developer GIF" />
+</p>
 
 ---
 
 ### Sobre Mí
 
-Soy estudiante de Ingeniería de Sistemas en mi **último semestre** con una gran pasión por el **Desarrollo Web Full-Stack**. Actualmente me desempeño como **Pasante Académico** en Humanitas Administradora de Riesgos.
+Soy **Ingeniero de Sistemas** con enfoque en **Desarrollo Web Full-Stack**, arquitectura de software y optimización de procesos. Me he desempeñado como **Pasante Académico** en **Humanitas Administradora de Riesgos**, construyendo y trabajando sobre soluciones digitales reales.
 
--  Cursando el **10mo semestre** de Ingeniería de Sistemas.
--  Enfocado en perfeccionar mis habilidades en el desarrollo web.
--  Me interesa la arquitectura de software y la optimización de procesos.
--  Contacto: **yermainviana0508@gmail.com**.
--  Abierto a oportunidades y proyectos desafiantes en desarrollo web.
+- 💻 Desarrollo aplicaciones web full-stack con **React, Angular, TypeScript, Python (Django)** y bases de datos como **PostgreSQL, Supabase, Oracle y MySQL**.
+- 🏗️ Me interesa el diseño de arquitectura limpia, modelado de datos y automatización de flujos.
+- 📫 Contacto: **yermainviana0508@gmail.com**.
+- 🚀 Abierto a oportunidades laborales, colaboraciones y proyectos desafiantes en desarrollo web.
 
 ---
 
@@ -52,8 +54,8 @@ Soy estudiante de Ingeniería de Sistemas en mi **último semestre** con una gra
 <p align="center">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" title="Git"/>
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" title="VS Code"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="45" title="MySQL Workbench"/> 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dbeaver/dbeaver-original.svg" width="45" title="DBeaver"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="45" title="MySQL Workbench"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dbeaver/dbeaver-original.svg" width="45" title="DBeaver"/>
 </p>
 
 ---
