@@ -1,12 +1,15 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW9teHo4bHByZ3N5Njh4bnd4bndxeXp0N3YwYmNvY3F5Znd5cmZpZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/V4NSRY3XNYY0S0T5In/giphy.gif" width="300" alt="Bienvenida GIF"/>
-  
-  <br/>
-  
-  <img src="https://media.giphy.com/media/QvB7YjR4n4sP9r9Q9o/giphy.gif" width="100"/>
-  <h1>Hola, soy Alejandro Viana</h1>
-  <h3>Estudiante de Ingeniería de Sistemas (10mo Semestre) | Full-Stack Developer</h3>
-</div>
+<h1 align="center">Hi 👋, I'm Adam Pithenwala</h1>
+<h3 align="center">Student at MITS, Gwalior🌟.</h3>
+
+<br>
+
+<p align="right"> <h3>Profile Views :-</h3> <img src="https://komarev.com/ghpvc/?username=adam-pw&label=Profile%20views&color=0e75b6&style=flat"
+    alt="adam-pw" /> 
+  </p>
+
+<br>
+
+<p><img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="adam-pw" /></p>
 
 ---
 
