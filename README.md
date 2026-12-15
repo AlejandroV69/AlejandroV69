@@ -4,17 +4,21 @@
 <br>
 
 <p align="right">
-  <h3>Visitas al perfil :-</h3>
+  <h3>Visitas al perfil :</h3>
   <img src="https://komarev.com/ghpvc/?username=AlejandroV69&label=Visitas%20al%20perfil&color=0e75b6&style=flat" alt="AlejandroV69" />
 </p>
 
 <br>
 
-<p><img align="right" src="./developer.gif" width="220" alt="GIF de desarrollador de Alejandro Viana" /></p>
+<p><img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="adam-pw" /></p>
+
+<p align="center">
+  <img src="./developer.gif" width="260" alt="GIF de desarrollador de Alejandro Viana" />
+</p>
 
 ### Sobre Mí
 
-Soy **Ingeniero de Sistemas** con enfoque en **Desarrollo Web Full-Stack**, arquitectura de software y optimización de procesos. Me he desempeñado como **Pasante Académico** en **Humanitas Administradora de Riesgos**, construyendo y trabajando sobre soluciones digitales reales.
+Soy Ingeniero de Sistemas con enfoque en Desarrollo Web Full-Stack, arquitectura de software y optimización de procesos. Tengo experiencia construyendo y participando en soluciones digitales aplicadas al sector de gestión de riesgos, transformando flujos operativos en herramientas web funcionales.
 
 - 💻 Desarrollo aplicaciones web full-stack con **React, Angular, TypeScript, Python (Django)** y bases de datos como **PostgreSQL, Supabase, Oracle y MySQL**.
 - 🏗️ Me interesa el diseño de arquitectura limpia, modelado de datos y automatización de flujos.
@@ -37,10 +41,8 @@ Soy **Ingeniero de Sistemas** con enfoque en **Desarrollo Web Full-Stack**, arqu
 
 <h4 align="center">Backend y Bases de Datos</h4>
 <p align="center">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="45" title="Django"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain-wordmark.svg" width="45" title="Django"/>
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" title="Python"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="45" title="C#"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="45" title="C++"/>
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="45" title="Oracle"/>
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" title="PostgreSQL"/>
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="45" title="Supabase"/>
@@ -58,23 +60,23 @@ Soy **Ingeniero de Sistemas** con enfoque en **Desarrollo Web Full-Stack**, arqu
 
 ### 📊 Estadísticas en GitHub
 
-<p><img align="center"
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=AlejandroV69&show_icons=true&locale=es&bg_color=0d1117&text_color=ffffff&layout=compact"
-    alt="Lenguajes más usados de AlejandroV69" /></p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=AlejandroV69&show_icons=true&locale=es&bg_color=0d1117&text_color=ffffff&layout=compact" alt="Lenguajes más usados de AlejandroV69" />
+</p>
 
 <br>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AlejandroV69&show_icons=true&locale=es&bg_color=0d1117&text_color=ffffff" alt="Estadísticas de AlejandroV69" />
+</p>
+
 <br>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=AlejandroV69&show_icons=true&locale=es&bg_color=0d1117&text_color=ffffff"
-    alt="Estadísticas de AlejandroV69" /></p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlejandroV69&theme=dark&background=0d1117&date_format=M%20j%5B%2C%20Y%5D" alt="Racha en GitHub de AlejandroV69" />
+</p>
 
-<br>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=AlejandroV69&theme=dark&background=0d1117&date_format=M%20j%5B%2C%20Y%5D" alt="Racha en GitHub de AlejandroV69" /></p>
-
-<p align="left"> <a href="https://x.com/viaana_05?s=21" target="blank"><img
-      src="https://img.shields.io/twitter/follow/viaana_05?logo=twitter&style=for-the-badge&label=Seguir" alt="Seguir a viaana_05" /></a> </p>
 
 ---
 
