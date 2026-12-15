@@ -25,6 +25,9 @@ Soy Ingeniero de Sistemas con enfoque en Desarrollo Web Full-Stack, arquitectura
 - 📫 Contacto: **yermainviana0508@gmail.com**.
 - 🚀 Abierto a oportunidades laborales, colaboraciones y proyectos desafiantes en desarrollo web.
 
+  
+<br clear="right"/>
+
 ---
 
 <br clear="right"/>
