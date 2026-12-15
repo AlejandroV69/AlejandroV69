@@ -85,7 +85,7 @@ Soy Ingeniero de Sistemas con enfoque en Desarrollo Web Full-Stack, arquitectura
 
 ---
 
-### 🔗 Conecta Conmigo
+<h3 align="center">🔗 Conecta Conmigo</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alejandro-viana-2a4a69309/" target="_blank">
