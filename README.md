@@ -1,16 +1,16 @@
 <h1 align="center">Hola, Soy Alejandro Viana</h1>
-<h3 align="center">Soy Ingeniero de Sistemas | Full-Stack Developer🌟.</h3>
+<h3 align="center">Soy Ingeniero de Sistemas | Desarrollador Full-Stack 🌟</h3>
 
 <br>
 
 <p align="right">
-  <h3>Profile Views :-</h3>
-  <img src="https://komarev.com/ghpvc/?username=AlejandroV69&label=Profile%20views&color=0e75b6&style=flat" alt="AlejandroV69" />
+  <h3>Visitas al perfil :-</h3>
+  <img src="https://komarev.com/ghpvc/?username=AlejandroV69&label=Visitas%20al%20perfil&color=0e75b6&style=flat" alt="AlejandroV69" />
 </p>
 
 <br>
 
-<p><img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="adam-pw" /></p>
+<p><img align="right" src="./developer.gif" width="220" alt="GIF de desarrollador de Alejandro Viana" /></p>
 
 ### Sobre Mí
 
@@ -35,7 +35,7 @@ Soy **Ingeniero de Sistemas** con enfoque en **Desarrollo Web Full-Stack**, arqu
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="45" title="Angular"/>
 </p>
 
-<h4 align="center">Backend & Databases</h4>
+<h4 align="center">Backend y Bases de Datos</h4>
 <p align="center">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="45" title="Django"/>
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" title="Python"/>
@@ -46,7 +46,7 @@ Soy **Ingeniero de Sistemas** con enfoque en **Desarrollo Web Full-Stack**, arqu
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="45" title="Supabase"/>
 </p>
 
-<h4 align="center">Herramientas & Otros</h4>
+<h4 align="center">Herramientas y Otros</h4>
 <p align="center">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" title="Git"/>
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" title="VS Code"/>
@@ -56,14 +56,25 @@ Soy **Ingeniero de Sistemas** con enfoque en **Desarrollo Web Full-Stack**, arqu
 
 ---
 
-<br>
+### 📊 Estadísticas en GitHub
 
-<h3>Statistical Data :-</h3>
 <p><img align="center"
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=AlejandroV69&show_icons=true&locale=en&bg_color=0d1117&text_color=ffffff&layout=compact"
-    alt="AlejandroV69" /></p>
+    src="https://github-readme-stats.vercel.app/api/top-langs?username=AlejandroV69&show_icons=true&locale=es&bg_color=0d1117&text_color=ffffff&layout=compact"
+    alt="Lenguajes más usados de AlejandroV69" /></p>
 
 <br>
+
+<br>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=AlejandroV69&show_icons=true&locale=es&bg_color=0d1117&text_color=ffffff"
+    alt="Estadísticas de AlejandroV69" /></p>
+
+<br>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=AlejandroV69&theme=dark&background=0d1117&date_format=M%20j%5B%2C%20Y%5D" alt="Racha en GitHub de AlejandroV69" /></p>
+
+<p align="left"> <a href="https://x.com/viaana_05?s=21" target="blank"><img
+      src="https://img.shields.io/twitter/follow/viaana_05?logo=twitter&style=for-the-badge&label=Seguir" alt="Seguir a viaana_05" /></a> </p>
 
 ---
 
@@ -71,12 +82,12 @@ Soy **Ingeniero de Sistemas** con enfoque en **Desarrollo Web Full-Stack**, arqu
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alejandro-viana-2a4a69309/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://www.instagram.com/viaana_alejandro" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
   <a href="https://x.com/viaana_05?s=21" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
   </a>
 </p>
