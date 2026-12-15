@@ -32,7 +32,7 @@ Soy Ingeniero de Sistemas con enfoque en Desarrollo Web Full-Stack, arquitectura
 
 <br clear="right"/>
 
-### 🛠️ Tecnologías y Herramientas
+<h3 align="center">🛠️ Tecnologías y Herramientas</h3>
 
 <h4 align="center">Frontend</h4>
 <p align="center">
@@ -63,7 +63,7 @@ Soy Ingeniero de Sistemas con enfoque en Desarrollo Web Full-Stack, arquitectura
 
 ---
 
-### 📊 Estadísticas en GitHub
+<h3 align="center">📊 Estadísticas en GitHub</h3>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=AlejandroV69&show_icons=true&locale=es&bg_color=0d1117&text_color=ffffff&layout=compact" alt="Lenguajes más usados de AlejandroV69" />
