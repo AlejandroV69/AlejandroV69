@@ -27,6 +27,8 @@ Soy Ingeniero de Sistemas con enfoque en Desarrollo Web Full-Stack, arquitectura
 
 ---
 
+<br clear="right"/>
+
 ### 🛠️ Tecnologías y Herramientas
 
 <h4 align="center">Frontend</h4>
